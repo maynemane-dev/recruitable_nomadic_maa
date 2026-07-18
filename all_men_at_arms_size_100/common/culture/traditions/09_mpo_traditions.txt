@@ -11,13 +11,23 @@ tradition_mpo_iron_cavalry = {
 
 	layers = {
 		0 = martial
-		1 = mediterranean
+		1 = steppe
 		4 = iron_cavalry.dds
 	}
 
 	is_shown = {
 		has_mpo_dlc_trigger = yes
+		OR = {
+			has_cultural_pillar = heritage_mongolic
+			has_cultural_pillar = heritage_turkic
+			has_cultural_pillar = heritage_magyar
+			scope:character = {
+				mpo_can_recruit_nomad_maa_trigger = yes
+			}
+		}
 	}
+
+	
 	can_pick = {
 		culture_not_pacifistic_trigger = yes
 		custom_tooltip = {
@@ -106,13 +116,22 @@ tradition_mpo_wolves_of_the_deep_steppe = {
 
 	layers = {
 		0 = martial
-		1 = mena
+		1 = steppe
 		4 = wolves_of_the_deep_steppe.dds
 	}
 
 	is_shown = {
 		has_mpo_dlc_trigger = yes
+		OR = {
+			has_cultural_pillar = heritage_mongolic
+			has_cultural_pillar = heritage_turkic
+			has_cultural_pillar = heritage_magyar
+			scope:character = {
+				mpo_can_recruit_nomad_maa_trigger = yes
+			}
+		}
 	}
+
 	can_pick = {
 		culture_not_pacifistic_trigger = yes
 		scope:character = {
@@ -195,7 +214,7 @@ tradition_devoted_horsemanship = {
 
 	layers = {
 		0 = martial
-		1 = mena
+		1 = steppe
 		4 = horses.dds
 	}
 
@@ -284,7 +303,7 @@ tradition_mpo_northern_tribes = {
 
 	layers = {
 		0 = steward
-		1 = western
+		1 = steppe
 		4 = northern_tribes.dds
 	}
 
