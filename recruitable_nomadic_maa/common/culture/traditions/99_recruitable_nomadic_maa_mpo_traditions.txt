@@ -118,7 +118,7 @@ tradition_mpo_wolves_of_the_deep_steppe = {
 
 	layers = {
 		0 = martial
-		1 = mena
+		1 = steppe
 		4 = wolves_of_the_deep_steppe.dds
 	}
 
