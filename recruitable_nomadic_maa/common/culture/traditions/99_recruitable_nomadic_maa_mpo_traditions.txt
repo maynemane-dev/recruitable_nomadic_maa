@@ -29,13 +29,13 @@
 			scope:character = {
 				has_trait = nomadic_philosophy
 			}
-			custom_description = {
-				text = culture_in_steppe_desc
-				any_culture_county = {
-					percent >= 0.4
-					any_county_province = {
-						geographical_region = world_steppe
-					}
+		}
+		custom_description = {
+			text = culture_in_steppe_desc
+			any_culture_county = {
+				percent >= 0.4
+				any_county_province = {
+					geographical_region = world_steppe
 				}
 			}
 		}
