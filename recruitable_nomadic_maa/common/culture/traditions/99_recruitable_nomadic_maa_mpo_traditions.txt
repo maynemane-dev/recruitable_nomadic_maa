@@ -47,7 +47,7 @@
 		unlock_horse_pastures_building = yes
 		steppe_hunt_success_chance = yes
 		unlock_voluntary_laampdom = yes
-		stewardship_traits_give_out_cav_bonus = yes
+		recruitable_nomadic_maa_torch_bearers = yes
 	}
 
 	character_modifier = {
